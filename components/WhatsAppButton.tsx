@@ -1,13 +1,20 @@
 'use client';
 
 import React, { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { MessageCircle, X, Sparkles, Send, Utensils, Sprout, HeartHandshake, ChevronRight } from 'lucide-react';
 import { useShop } from '@/context/ShopContext';
 import { PARENT_COMPANY } from '@/data/ventures';
 
 export default function WhatsAppButton() {
+  const pathname = usePathname();
   const { openWhatsApp } = useShop();
   const [isOpen, setIsOpen] = useState(false);
+
+  // Return null on the corporate portal homepage so it matches the clean reference image
+  if (pathname === '/') {
+    return null;
+  }
 
   const quickOptions = [
     {

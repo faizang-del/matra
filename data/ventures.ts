@@ -10,7 +10,7 @@ export interface ServiceItem {
 }
 
 export interface VentureVertical {
-  id: 'foods' | 'consultants' | 'digital' | 'home-services';
+  id: 'foods' | 'consultants' | 'digital' | 'home-services' | 'astro';
   name: string;
   shortName: string;
   tagline: string;
@@ -132,16 +132,64 @@ export const VENTURE_VERTICALS: VentureVertical[] = [
       'Custom ERP, Inventory & Automation Dashboards',
     ],
     ctaText: 'Explore Digital Solutions',
-    ctaHref: '#ventures',
+    ctaHref: '/digital',
+  },
+  {
+    id: 'astro',
+    name: 'Mātra Astro',
+    shortName: 'Astro',
+    tagline: 'Astrology & Consultations',
+    description: 'Vedic astrology, personalized birth chart readings, auspicious timing (Muhurtam), and gemstone guidance for harmonious living.',
+    status: 'Book Consultations',
+    badge: 'Astrology & Consultations',
+    icon: 'Moon',
+    features: [
+      'Comprehensive Vedic Kundli & Horoscope Analysis',
+      'Career, Marriage, Health & Financial Timing Consultations',
+      'Auspicious Muhurtam Planning for Griha Pravesh & Weddings',
+      'Authentic Gemstone & Remedial Life Advisory',
+    ],
+    ctaText: 'Visit',
+    ctaHref: '/astro',
+    services: [
+      {
+        id: 'astro-kundli',
+        name: 'Comprehensive Vedic Birth Chart (Kundli) Reading',
+        duration: '45 mins • 1-on-1 Astrologer Session',
+        price: 999,
+        originalPrice: 1499,
+        badge: 'Most Popular',
+        description: 'In-depth analysis of planetary placements, Dasha periods, career timing, and health indicators.',
+        highlights: [
+          'Detailed planetary strength analysis',
+          'Upcoming 3-year Dasha phase predictions',
+          'Practical gemstone & Vedic remedies',
+        ],
+      },
+      {
+        id: 'astro-muhurtam',
+        name: 'Auspicious Muhurtam & Event Planning',
+        duration: '30 mins • Consultation',
+        price: 799,
+        originalPrice: 1199,
+        badge: 'Weddings & Beginnings',
+        description: 'Identify the most auspicious cosmic timing for weddings, business launches, and property registrations.',
+        highlights: [
+          'Calculated by verified Vedic astrologers',
+          'Panchang & Nakshatra compatibility',
+          'Written timing report provided',
+        ],
+      },
+    ],
   },
   {
     id: 'home-services',
-    name: 'MATRA Home Services',
+    name: 'Mātra Home Services',
     shortName: 'Home Services',
     tagline: 'Home Repair & Maintenance',
     description: 'Bringing tranquility to living spaces with verified, punctual home repairs, electrical, plumbing, carpentry, and preventive home wellness upkeep.',
     status: 'Phased Launch',
-    badge: 'Phased Rollout • Coming Soon',
+    badge: 'Phased Rollout • Early Access',
     icon: 'Wrench',
     features: [
       'Verified, Background-Checked Technicians',
@@ -149,7 +197,7 @@ export const VENTURE_VERTICALS: VentureVertical[] = [
       'Preventive Seasonal Home Maintenance Packages',
       'Direct WhatsApp Booking & Priority Dispatch',
     ],
-    ctaText: 'Join Priority Waitlist',
-    ctaHref: '#ventures',
+    ctaText: 'Visit',
+    ctaHref: '/home-services',
   },
 ];

@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { 
   Search, Heart, ShoppingBag, Menu, X, ArrowRight, Truck, 
   MessageCircle, ChevronDown, Sparkles
@@ -11,6 +12,8 @@ import { useShop } from '@/context/ShopContext';
 import { PARENT_COMPANY } from '@/data/ventures';
 
 export default function Header() {
+  const pathname = usePathname();
+
   const {
     totalCartCount,
     wishlist,
@@ -34,6 +37,11 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Return null on the corporate portal homepage so it matches the clean reference image
+  if (pathname === '/') {
+    return null;
+  }
+
   const navLinks = [
     { label: 'About Us', href: '/about', subtitle: 'A Calmer Way of Living' },
     { label: 'Contact', href: '/contact', subtitle: 'Official Desks & Inquiries' },
@@ -45,10 +53,12 @@ export default function Header() {
       <div className="bg-[#12331b] text-white text-[11px] sm:text-xs py-1.5 px-3 sm:px-6 border-b border-[#1b4528]/50 select-none">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-shrink-0">
-            <span className="inline-block w-1.5 h-1.5 rounded-full bg-agri-gold animate-pulse"></span>
-            <span className="font-bold text-agri-gold tracking-wider uppercase text-[10px]">
-              Mātra Ventures
-            </span>
+            <Link href="/" className="flex items-center gap-1.5 hover:opacity-85 transition-opacity">
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-agri-gold animate-pulse"></span>
+              <span className="font-bold text-agri-gold tracking-wider uppercase text-[10px]">
+                ← MATRA Ventures Portal
+              </span>
+            </Link>
             <span className="text-white/40 hidden sm:inline">•</span>
             <span className="text-white/80 hidden sm:inline font-normal">
               A Calmer Way of Living
@@ -84,9 +94,9 @@ export default function Header() {
           
           {/* Brand Logo - Official Mātra Logo with Tagline */}
           <Link
-            href="/"
+            href="/foods"
             className="flex items-center flex-shrink-0 select-none py-0.5 group"
-            aria-label="Mātra - A Calmer Way of Living"
+            aria-label="Mātra Foods - A Calmer Way of Living"
           >
             <div className="relative h-8 sm:h-9 w-28 sm:w-32 flex items-center transition-transform duration-200 group-hover:opacity-95">
               <Image

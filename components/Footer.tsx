@@ -3,16 +3,23 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Sprout, Phone, Mail, MapPin, Facebook, Instagram, Twitter, Youtube, ArrowUp, ShieldCheck, Truck, Lock } from 'lucide-react';
 import { useShop } from '@/context/ShopContext';
 import { PARENT_COMPANY } from '@/data/ventures';
 
 export default function Footer() {
+  const pathname = usePathname();
   const { setIsOrderTrackingOpen, openWhatsApp } = useShop();
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
+  // Return null on the corporate portal homepage so it matches the clean reference image
+  if (pathname === '/') {
+    return null;
+  }
 
   return (
     <footer className="bg-agri-footer text-emerald-100 pt-16 pb-8 border-t border-white/10 relative overflow-hidden">
