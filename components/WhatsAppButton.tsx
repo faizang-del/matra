@@ -11,8 +11,8 @@ export default function WhatsAppButton() {
   const { openWhatsApp } = useShop();
   const [isOpen, setIsOpen] = useState(false);
 
-  // Return null on the corporate portal homepage so it matches the clean reference image
-  if (pathname === '/') {
+  // Return null on the corporate portal homepage and dedicated Astro portal so they render custom branding
+  if (pathname === '/' || pathname.startsWith('/astro')) {
     return null;
   }
 

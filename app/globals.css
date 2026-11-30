@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,400;1,700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -8,18 +8,82 @@
   :root {
     --font-comfortaa: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif;
     --font-outfit: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif;
-    --font-plus-jakarta: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif;
+    --font-berkshire: 'Berkshire Swash', cursive, serif;
+    --font-josefin: 'Josefin Sans', sans-serif;
+    --font-cinzel: 'Cinzel', 'Playfair Display', Georgia, serif;
+    --color-astrologia-bg: #150F3D;
+    --color-astrologia-card: #201A46;
+    --color-astrologia-gold: #CC9E75;
+    --color-astrologia-cream: #EFDAB7;
   }
 
-  html,
-  body,
-  input,
-  button,
-  select,
-  textarea,
-  h1, h2, h3, h4, h5, h6,
-  p, span, a, div, * {
-    font-family: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif !important;
+  /* Default Foods font */
+  body:not(.astro-page) {
+    font-family: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif;
+  }
+
+  body:not(.astro-page) input,
+  body:not(.astro-page) button,
+  body:not(.astro-page) select,
+  body:not(.astro-page) textarea,
+  body:not(.astro-page) h1, 
+  body:not(.astro-page) h2, 
+  body:not(.astro-page) h3, 
+  body:not(.astro-page) h4, 
+  body:not(.astro-page) h5, 
+  body:not(.astro-page) h6,
+  body:not(.astro-page) p, 
+  body:not(.astro-page) span, 
+  body:not(.astro-page) a {
+    font-family: 'Comic Sans MS', 'Comic Sans', 'Comic Neue', cursive, sans-serif;
+  }
+
+  /* Dedicated Exact Astrologia Typography & Palette for MATRA Astro */
+  body.astro-page {
+    background-color: #150F3D !important;
+    color: #ffffff !important;
+  }
+
+  .astro-theme,
+  .astro-theme *,
+  .astro-theme input,
+  .astro-theme button,
+  .astro-theme select,
+  .astro-theme textarea,
+  .astro-theme p,
+  .astro-theme span,
+  .astro-theme div,
+  .astro-theme a,
+  .astro-theme label,
+  .astro-booking-modal,
+  .astro-booking-modal *,
+  body.astro-page,
+  body.astro-page * {
+    font-family: 'Josefin Sans', system-ui, -apple-system, sans-serif !important;
+  }
+
+  .astro-theme h1,
+  .astro-theme h2,
+  .astro-theme h3,
+  .astro-theme h4,
+  .astro-theme .font-heading,
+  .astro-theme .font-berkshire,
+  .astro-theme .astro-font-heading,
+  .astro-theme .astro-title,
+  body.astro-page h1,
+  body.astro-page h2,
+  body.astro-page h3,
+  body.astro-page h4 {
+    font-family: 'Berkshire Swash', cursive, serif !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .astro-theme h5,
+  .astro-theme h6,
+  .astro-theme .font-accent {
+    font-family: 'Josefin Sans', sans-serif !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.12em !important;
   }
 
   html {
@@ -150,6 +214,62 @@
 
 .animate-particle-3 {
   animation: floatParticle 8s ease-in-out infinite 3s;
+}
+
+/* Celestial & Astrology Animations (Astrologia Template Inspired) */
+@keyframes spinCounterClockwise {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes celestialPulse {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+    filter: drop-shadow(0 0 25px rgba(139, 92, 246, 0.45));
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.04);
+    filter: drop-shadow(0 0 45px rgba(212, 163, 115, 0.65));
+  }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.25); }
+}
+
+.animate-spin-reverse {
+  animation: spinCounterClockwise 35s linear infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 30s linear infinite;
+}
+
+.animate-celestial-pulse {
+  animation: celestialPulse 4.5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: starTwinkle 3s ease-in-out infinite;
+}
+
+.cosmic-gradient-bg {
+  background: radial-gradient(circle at 50% 20%, #151c36 0%, #090e1f 45%, #040711 100%);
+}
+
+.cosmic-card {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(139, 92, 246, 0.22);
+}
+
+.cosmic-card:hover {
+  border-color: rgba(212, 163, 115, 0.6);
+  box-shadow: 0 15px 35px -5px rgba(99, 102, 241, 0.25);
 }
 
 /* Hide Netlify Badge */

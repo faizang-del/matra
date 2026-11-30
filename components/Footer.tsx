@@ -16,8 +16,8 @@ export default function Footer() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Return null on the corporate portal homepage so it matches the clean reference image
-  if (pathname === '/') {
+  // Return null on the corporate portal homepage and dedicated Astro portal so they render custom branding
+  if (pathname === '/' || pathname.startsWith('/astro')) {
     return null;
   }
 

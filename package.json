@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "predev": "node -e \"const fs=require('fs');fs.mkdirSync('.next/server',{recursive:true});if(!fs.existsSync('.next/server/middleware-manifest.json'))fs.writeFileSync('.next/server/middleware-manifest.json',JSON.stringify({version:2,middleware:{},functions:{},sortedMiddleware:[]}));\"",
     "dev": "next dev -p 3000",
     "build": "next build",
     "start": "next start -p 3000",

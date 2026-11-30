@@ -52,8 +52,9 @@ export default function HomePage() {
     },
     {
       id: 'astro',
-      title: 'Mātra Astro',
+      title: 'Mātra Astrology',
       subtitle: 'Astrology & Consultations',
+      href: '/astro',
       icon: (
         // Crescent Moon with 3 Stars Icon
         <svg
@@ -158,7 +159,7 @@ export default function HomePage() {
             </p>
             <div className="pt-0.5 sm:pt-1">
               <Link
-                href={projects[0].href}
+                href={projects[0].href || '/foods'}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 px-4 py-0.5 sm:px-5 sm:py-1 rounded-full border border-[#4ade80]/80 text-[#4ade80] hover:text-black hover:bg-[#4ade80] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-[0_0_15px_rgba(74,222,128,0.4)] active:scale-95"
@@ -182,7 +183,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          {/* Mid Left: Mātra Astro */}
+          {/* Mid Left: Mātra Astro (Active Website) */}
           <div className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
             <div className="transition-transform duration-300 group-hover:scale-110">
               {projects[2].icon}
@@ -193,6 +194,17 @@ export default function HomePage() {
             <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
               {projects[2].subtitle}
             </p>
+            <div className="pt-0.5 sm:pt-1">
+              <Link
+                href={projects[2].href || '/astro'}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-4 py-0.5 sm:px-5 sm:py-1 rounded-full border border-[#4ade80]/80 text-[#4ade80] hover:text-black hover:bg-[#4ade80] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-[0_0_15px_rgba(74,222,128,0.4)] active:scale-95"
+              >
+                <span>Visit</span>
+                <ArrowUpRight className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
+              </Link>
+            </div>
           </div>
 
           {/* Mid Right: Mātra Consultants */}
