@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { 
   Moon, Sparkles, ArrowRight, ArrowLeft, ShieldCheck, Star, 
   Compass, Award, Users, Zap, Mail, Phone,
-  Facebook, Instagram, Twitter, Youtube, ChevronDown, Check
+  Facebook, Instagram, Twitter, Youtube, Check
 } from 'lucide-react';
 import AstroBookingModal, { ASTRO_SERVICES } from '@/components/AstroBookingModal';
 
@@ -151,7 +151,6 @@ export default function MatraAstroPage() {
   const [selectedServiceId, setSelectedServiceId] = useState<string>('kundli-deepdive');
   const [activeZodiacIndex, setActiveZodiacIndex] = useState<number | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [pagesDropdownOpen, setPagesDropdownOpen] = useState(false);
 
   // Form State for Join Membership / Birth Chart Form
   const [formName, setFormName] = useState('');
@@ -295,31 +294,6 @@ export default function MatraAstroPage() {
             <a href="#contact" className="hover:text-[#CC9E75] transition-colors">
               Contact us
             </a>
-
-            {/* Pages Dropdown */}
-            <div className="relative group">
-              <button 
-                onClick={() => setPagesDropdownOpen(!pagesDropdownOpen)}
-                className="flex items-center gap-1 hover:text-[#CC9E75] transition-colors"
-              >
-                <span>Pages</span>
-                <ChevronDown className="w-3.5 h-3.5 transition-transform group-hover:rotate-180" />
-              </button>
-              <div className="absolute top-full left-0 mt-3 w-48 rounded-xl bg-[#201A46] border border-white/10 shadow-2xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                <a href="#zodiac" className="block px-4 py-2 hover:bg-white/5 hover:text-[#CC9E75] text-xs transition-colors">
-                  Single Horoscope
-                </a>
-                <a href="#who-am-i" className="block px-4 py-2 hover:bg-white/5 hover:text-[#CC9E75] text-xs transition-colors">
-                  Team
-                </a>
-                <a href="#testimonials" className="block px-4 py-2 hover:bg-white/5 hover:text-[#CC9E75] text-xs transition-colors">
-                  Testimonials
-                </a>
-                <a href="#why-choose" className="block px-4 py-2 hover:bg-white/5 hover:text-[#CC9E75] text-xs transition-colors">
-                  FAQ & Benefits
-                </a>
-              </div>
-            </div>
           </nav>
 
           {/* Header Action Button */}
@@ -1209,7 +1183,7 @@ export default function MatraAstroPage() {
       <footer id="contact" className="bg-[#0C0824] border-t border-white/10 pt-16 pb-10 text-neutral-400 text-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
             
             {/* Column 1: Logo & Brand */}
             <div className="space-y-4">
@@ -1256,6 +1230,40 @@ export default function MatraAstroPage() {
                   <span>Return to MATRA Portal</span>
                 </Link>
               </div>
+            </div>
+
+            {/* Column 2: Explore Pages */}
+            <div className="space-y-3">
+              <div className="text-[11px] uppercase tracking-wider text-[#CC9E75] font-semibold">
+                Explore Pages
+              </div>
+              <ul className="space-y-2 text-xs text-neutral-300">
+                <li>
+                  <Link href="/astro/single-horoscope" className="hover:text-[#CC9E75] transition-colors flex items-center gap-1.5">
+                    <span className="text-[#CC9E75]">✦</span> Single Horoscope
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/astro/team" className="hover:text-[#CC9E75] transition-colors flex items-center gap-1.5">
+                    <span className="text-[#CC9E75]">✦</span> Astrologer Team
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/astro/testimonials" className="hover:text-[#CC9E75] transition-colors flex items-center gap-1.5">
+                    <span className="text-[#CC9E75]">✦</span> Testimonials
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/astro/faq" className="hover:text-[#CC9E75] transition-colors flex items-center gap-1.5">
+                    <span className="text-[#CC9E75]">✦</span> FAQ &amp; Benefits
+                  </Link>
+                </li>
+                <li>
+                  <a href="#zodiac" className="hover:text-[#CC9E75] transition-colors flex items-center gap-1.5">
+                    <span className="text-[#CC9E75]">✦</span> 12 Zodiac Insights
+                  </a>
+                </li>
+              </ul>
             </div>
 
             {/* Column 2: Contact Info */}
