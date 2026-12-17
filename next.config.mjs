@@ -30,6 +30,11 @@ const nextConfig = {
         destination: '/products/:id',
         permanent: true,
       },
+      {
+        source: '/astro/:path+',
+        destination: '/astro',
+        permanent: false,
+      },
     ];
   },
 };

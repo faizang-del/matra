@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Matra Astrology – Astrology & Consultations | A Calmer Way of Living',
+  title: 'MATRA Astrology | Personalised Astrology Guidance',
   description:
-    'Online astrology consultations and personalised guidance, with service selection and online payment facilities.',
+    'Explore personalised astrology guidance with MATRA Astrology. One-to-one sessions at ₹500 for one question with a 5-minute consultation via WhatsApp.',
 };
 
 export default function AstroLayout({
