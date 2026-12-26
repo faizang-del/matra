@@ -9,6 +9,8 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
+  const iconClass = 'w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#1b4528] stroke-current';
+
   const projects = [
     {
       id: 'foods',
@@ -19,7 +21,7 @@ export default function HomePage() {
       icon: (
         // Leaf Icon
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#4ade80] stroke-current"
+          className={iconClass}
           viewBox="0 0 24 24"
           fill="none"
           strokeWidth="1.8"
@@ -38,7 +40,7 @@ export default function HomePage() {
       icon: (
         // Smartphone Icon
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#4ade80] stroke-current"
+          className={iconClass}
           viewBox="0 0 24 24"
           fill="none"
           strokeWidth="1.8"
@@ -58,7 +60,7 @@ export default function HomePage() {
       icon: (
         // Crescent Moon with 3 Stars Icon
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#4ade80] stroke-current"
+          className={iconClass}
           viewBox="0 0 24 24"
           fill="none"
           strokeWidth="1.8"
@@ -78,7 +80,7 @@ export default function HomePage() {
       icon: (
         // Briefcase Icon
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#4ade80] stroke-current"
+          className={iconClass}
           viewBox="0 0 24 24"
           fill="none"
           strokeWidth="1.8"
@@ -97,7 +99,7 @@ export default function HomePage() {
       icon: (
         // House with Wrench Icon
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 text-[#4ade80] stroke-current"
+          className={iconClass}
           viewBox="0 0 24 24"
           fill="none"
           strokeWidth="1.8"
@@ -112,32 +114,32 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="fixed inset-0 w-screen h-screen max-h-screen bg-[#000000] text-white flex flex-col justify-between py-1.5 sm:py-3 md:py-4 px-3 sm:px-6 md:px-8 overflow-hidden z-30 selection:bg-emerald-500 selection:text-black">
+    <div className="fixed inset-0 w-screen h-screen max-h-screen bg-[#f8f6f0] bg-gradient-to-br from-[#f8f6f0] via-[#f4f7f1] to-[#e7efe5] text-[#163e21] flex flex-col justify-between py-1.5 sm:py-3 md:py-4 px-3 sm:px-6 md:px-8 overflow-hidden z-30 selection:bg-[#1b4528] selection:text-[#f8f6f0]">
       {/* Top Header Section: Logo, Tagline, Divider, Company Name */}
       <header className="max-w-3xl mx-auto w-full flex flex-col items-center text-center flex-shrink-0 pt-0.5 sm:pt-1">
-        {/* Brand Logo: Green Mātra with Gold Macron Bar */}
+        {/* Brand Logo: Forest Green Mātra with Gold Macron Bar */}
         <div className="flex flex-col items-center select-none">
-          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-[#48a169] flex items-center justify-center font-heading">
+          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-[#163e21] flex items-center justify-center font-heading">
             <span>M</span>
             <span className="relative inline-block">
               {/* Gold Macron bar above 'a' */}
-              <span className="absolute -top-0.5 sm:-top-1 left-1/2 -translate-x-1/2 w-2.5 sm:w-4 h-0.5 sm:h-1 bg-[#d4a373] rounded-full" />
+              <span className="absolute -top-0.5 sm:-top-1 left-1/2 -translate-x-1/2 w-2.5 sm:w-4 h-0.5 sm:h-1 bg-[#c49b4c] rounded-full" />
               <span>a</span>
             </span>
             <span>tra</span>
           </div>
 
           {/* Golden Tagline */}
-          <div className="text-[9px] sm:text-[11px] md:text-xs font-extrabold tracking-[0.22em] sm:tracking-[0.26em] text-[#d4a373] uppercase mt-0.5 font-heading">
+          <div className="text-[9px] sm:text-[11px] md:text-xs font-extrabold tracking-[0.22em] sm:tracking-[0.26em] text-[#a87c32] uppercase mt-0.5 font-heading">
             A CALMER WAY OF LIVING
           </div>
         </div>
 
         {/* Thin Horizontal Divider Line */}
-        <div className="w-full max-w-2xl my-1.5 sm:my-2 border-t border-neutral-800" />
+        <div className="w-full max-w-2xl my-1.5 sm:my-2 border-t border-[#163e21]/15" />
 
         {/* Parent Company Name */}
-        <h2 className="text-xs sm:text-sm text-white/90 font-medium tracking-wide">
+        <h2 className="text-xs sm:text-sm text-[#1b2621]/85 font-medium tracking-wide">
           MATRA Ventures Private Limited
         </h2>
       </header>
@@ -146,79 +148,32 @@ export default function HomePage() {
       <main className="flex-1 flex flex-col justify-center max-w-3xl mx-auto w-full my-auto py-0 sm:py-1">
         {/* Row 1 & 2: 2-Column Grid (Foods & Astro on Left, Digital & Consultants on Right) */}
         <div className="grid grid-cols-2 gap-x-4 sm:gap-x-12 md:gap-x-16 lg:gap-x-24 gap-y-3 sm:gap-y-4 md:gap-y-5">
-          {/* Top Left: Mātra Foods (Active Website) */}
-          <div className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
-            <div className="transition-transform duration-300 group-hover:scale-110">
-              {projects[0].icon}
+          {projects.slice(0, 4).map((project) => (
+            <div key={project.id} className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
+              <div className="transition-transform duration-300 group-hover:scale-110">
+                {project.icon}
+              </div>
+              <h3 className="text-xs sm:text-sm md:text-base font-bold text-[#163e21] tracking-wide">
+                {project.title}
+              </h3>
+              <p className="text-[10px] sm:text-xs text-[#4f6255] font-normal leading-tight">
+                {project.subtitle}
+              </p>
+              {project.href && (
+                <div className="pt-0.5 sm:pt-1">
+                  <Link
+                    href={project.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 px-4 py-0.5 sm:px-5 sm:py-1 rounded-full border border-[#1b4528]/70 text-[#1b4528] hover:text-white hover:bg-[#1b4528] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-[0_4px_14px_rgba(27,69,40,0.25)] active:scale-95"
+                  >
+                    <span>Visit</span>
+                    <ArrowUpRight className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
+                  </Link>
+                </div>
+              )}
             </div>
-            <h3 className="text-xs sm:text-sm md:text-base font-bold text-white tracking-wide">
-              {projects[0].title}
-            </h3>
-            <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
-              {projects[0].subtitle}
-            </p>
-            <div className="pt-0.5 sm:pt-1">
-              <Link
-                href={projects[0].href || '/foods'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 px-4 py-0.5 sm:px-5 sm:py-1 rounded-full border border-[#4ade80]/80 text-[#4ade80] hover:text-black hover:bg-[#4ade80] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-[0_0_15px_rgba(74,222,128,0.4)] active:scale-95"
-              >
-                <span>Visit</span>
-                <ArrowUpRight className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-              </Link>
-            </div>
-          </div>
-
-          {/* Top Right: Mātra Digital */}
-          <div className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
-            <div className="transition-transform duration-300 group-hover:scale-110">
-              {projects[1].icon}
-            </div>
-            <h3 className="text-xs sm:text-sm md:text-base font-bold text-white tracking-wide">
-              {projects[1].title}
-            </h3>
-            <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
-              {projects[1].subtitle}
-            </p>
-          </div>
-
-          {/* Mid Left: Mātra Astro (Active Website) */}
-          <div className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
-            <div className="transition-transform duration-300 group-hover:scale-110">
-              {projects[2].icon}
-            </div>
-            <h3 className="text-xs sm:text-sm md:text-base font-bold text-white tracking-wide">
-              {projects[2].title}
-            </h3>
-            <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
-              {projects[2].subtitle}
-            </p>
-            <div className="pt-0.5 sm:pt-1">
-              <Link
-                href={projects[2].href || '/astro'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 px-4 py-0.5 sm:px-5 sm:py-1 rounded-full border border-[#4ade80]/80 text-[#4ade80] hover:text-black hover:bg-[#4ade80] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-[0_0_15px_rgba(74,222,128,0.4)] active:scale-95"
-              >
-                <span>Visit</span>
-                <ArrowUpRight className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-              </Link>
-            </div>
-          </div>
-
-          {/* Mid Right: Mātra Consultants */}
-          <div className="flex flex-col items-center text-center space-y-0.5 sm:space-y-1 group">
-            <div className="transition-transform duration-300 group-hover:scale-110">
-              {projects[3].icon}
-            </div>
-            <h3 className="text-xs sm:text-sm md:text-base font-bold text-white tracking-wide">
-              {projects[3].title}
-            </h3>
-            <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
-              {projects[3].subtitle}
-            </p>
-          </div>
+          ))}
         </div>
 
         {/* Row 3: Bottom Centered: Mātra Home Services */}
@@ -226,17 +181,17 @@ export default function HomePage() {
           <div className="transition-transform duration-300 group-hover:scale-110">
             {projects[4].icon}
           </div>
-          <h3 className="text-xs sm:text-sm md:text-base font-bold text-white tracking-wide">
+          <h3 className="text-xs sm:text-sm md:text-base font-bold text-[#163e21] tracking-wide">
             {projects[4].title}
           </h3>
-          <p className="text-[10px] sm:text-xs text-neutral-400 font-normal leading-tight">
+          <p className="text-[10px] sm:text-xs text-[#4f6255] font-normal leading-tight">
             {projects[4].subtitle}
           </p>
         </div>
       </main>
 
       {/* Subtle Bottom Footer */}
-      <footer className="text-center text-[9px] sm:text-[10px] text-neutral-500 py-0.5 flex-shrink-0">
+      <footer className="text-center text-[9px] sm:text-[10px] text-[#5a6b5f] py-0.5 flex-shrink-0">
         <p>© {new Date().getFullYear()} MATRA Ventures Private Limited. All rights reserved.</p>
       </footer>
     </div>

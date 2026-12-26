@@ -357,7 +357,6 @@ export default function CheckoutModal() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Rahul Sharma"
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       className="w-full px-3.5 py-2 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-agri-primary font-medium"
@@ -370,7 +369,6 @@ export default function CheckoutModal() {
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. 9876543210"
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
                       className="w-full px-3.5 py-2 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-agri-primary font-medium"
@@ -386,7 +384,6 @@ export default function CheckoutModal() {
                     <input
                       type="text"
                       required
-                      placeholder="House / Flat no, Building, Street, Area"
                       value={form.address}
                       onChange={(e) => setForm({ ...form, address: e.target.value })}
                       className="w-full px-3.5 py-2 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-agri-primary font-medium"
@@ -399,7 +396,6 @@ export default function CheckoutModal() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. 560001"
                       value={form.postalCode}
                       onChange={(e) => setForm({ ...form, postalCode: e.target.value })}
                       className="w-full px-3.5 py-2 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-agri-primary font-medium"

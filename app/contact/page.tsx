@@ -254,7 +254,6 @@ export default function ContactPage() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Arvind Sharma"
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agri-forest focus:ring-2 focus:ring-agri-forest/20 text-sm outline-none transition-all"
@@ -268,7 +267,6 @@ export default function ContactPage() {
                     <input
                       type="tel"
                       required
-                      placeholder="+91 98765 43210"
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agri-forest focus:ring-2 focus:ring-agri-forest/20 text-sm outline-none transition-all"
@@ -283,7 +281,6 @@ export default function ContactPage() {
                   <input
                     type="email"
                     required
-                    placeholder="arvind.sharma@example.com"
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agri-forest focus:ring-2 focus:ring-agri-forest/20 text-sm outline-none transition-all"
@@ -324,7 +321,6 @@ export default function ContactPage() {
                   <textarea
                     rows={4}
                     required
-                    placeholder="Please specify your query, custom garland requirements, or preferred consultation dates..."
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
                     className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agri-forest focus:ring-2 focus:ring-agri-forest/20 text-sm outline-none transition-all resize-none"

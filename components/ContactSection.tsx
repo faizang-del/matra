@@ -89,7 +89,7 @@ export default function ContactSection() {
                 {
                   icon: Mail,
                   title: 'Email Desks',
-                  desc: 'Orders: care@matrafoods.com | Wholesale: b2b@matrafoods.com',
+                  desc: 'Orders & Wholesale: matraglobalindia@gmail.com',
                 },
                 {
                   icon: Clock,
@@ -151,7 +151,6 @@ export default function ContactSection() {
                       required
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      placeholder="e.g. Faizan Bhat"
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 text-xs font-medium focus:outline-none focus:border-agri-primary focus:ring-1 focus:ring-agri-primary transition-all"
                     />
                   </div>
@@ -163,7 +162,6 @@ export default function ContactSection() {
                       required
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      placeholder="faizan@example.com"
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 text-xs font-medium focus:outline-none focus:border-agri-primary focus:ring-1 focus:ring-agri-primary transition-all"
                     />
                   </div>
@@ -177,7 +175,6 @@ export default function ContactSection() {
                       required
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                      placeholder="+91 98765 43210"
                       className="w-full px-4 py-3 rounded-xl border border-gray-200 text-xs font-medium focus:outline-none focus:border-agri-primary focus:ring-1 focus:ring-agri-primary transition-all"
                     />
                   </div>
@@ -205,7 +202,6 @@ export default function ContactSection() {
                     required
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
-                    placeholder="Tell us about the staples or bulk quantities you need..."
                     className="w-full px-4 py-3 rounded-xl border border-gray-200 text-xs font-medium focus:outline-none focus:border-agri-primary focus:ring-1 focus:ring-agri-primary transition-all resize-none"
                   />
                 </div>
